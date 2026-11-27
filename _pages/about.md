@@ -34,32 +34,23 @@ redirect_from:
   <header class="section-heading">
     <p class="eyebrow">Career and education</p>
     <h2 id="career-heading">A path through engineering, research, and applied ML</h2>
-    <p>Four milestones, in chronological order. The M.Tech and Amazon internship overlapped during the final phase of the degree.</p>
+    <p>Experience and education in reverse chronological order. The M.Tech and Amazon internship overlapped during the final phase of the degree.</p>
   </header>
 
   <div class="career-timeline">
     <article class="career-entry">
-      <div class="career-entry__mark" aria-hidden="true">GB</div>
+      <img class="career-entry__mark" src="{{ '/images/portfolio/amazon_logo.jpeg' | relative_url }}" alt="Amazon logo">
       <div class="career-entry__body">
-        <p class="career-entry__date">2018 to 2022 · Education</p>
-        <h3>B.Tech, Electronics and Communication Engineering</h3>
-        <p class="career-entry__org">Govind Ballabh Pant Institute · Uttarakhand Technical University</p>
-        <p>Specialization in Intelligent Systems. This engineering foundation led to later work in machine learning and data-driven systems.</p>
+        <p class="career-entry__date">March 2026 to September 2026 · Bengaluru, India</p>
+        <h3>Applied Scientist Intern</h3>
+        <p class="career-entry__org">Amazon India · Amazon Music</p>
+        <p><strong>SyncCorrection:</strong> Built a deep-learning lyric-audio alignment model for a multi-million-track catalogue. Median onset error was 85 ms, and 97.1% of line starts were within 500 ms. Confidence-based safety routing was projected to reduce tickets by about 26%.</p><p><strong>FactRanker:</strong> Developed an LLM-assisted labeling pipeline that reached 73% evidence precision, 21 percentage points above the baseline. Ranking changes were associated with 40% lower repetition and 25% higher diversity in production.</p>
+        <a class="text-link" href="{{ '/experience/' | relative_url }}">Read the experience details <span aria-hidden="true">↗</span></a>
       </div>
     </article>
 
     <article class="career-entry">
-      <div class="career-entry__mark" aria-hidden="true">GS</div>
-      <div class="career-entry__body">
-        <p class="career-entry__date">November 2022 to September 2023 · Industry</p>
-        <h3>Data Engineer Intern</h3>
-        <p class="career-entry__org">Gramrite Solutions</p>
-        <p>Worked on Smart IVR classification, web scraping and data collection, and data visualization and analysis. The keypad-interaction classifier reached approximately 91% accuracy.</p>
-      </div>
-    </article>
-
-    <article class="career-entry">
-      <div class="career-entry__mark" aria-hidden="true">DTU</div>
+      <img class="career-entry__mark" src="{{ '/images/portfolio/dtu.jpeg' | relative_url }}" alt="Delhi Technological University logo">
       <div class="career-entry__body">
         <p class="career-entry__date">2024 to 2026 · Education</p>
         <h3>M.Tech by Research, Computer Science and Engineering</h3>
@@ -69,13 +60,22 @@ redirect_from:
     </article>
 
     <article class="career-entry">
-      <div class="career-entry__mark career-entry__mark--amazon" aria-hidden="true">AM</div>
+      <img class="career-entry__mark" src="{{ '/images/portfolio/gramrite.jpeg' | relative_url }}" alt="Gramrite Solutions logo">
       <div class="career-entry__body">
-        <p class="career-entry__date">March 2026 to September 2026 · Bengaluru, India</p>
-        <h3>Applied Scientist Intern</h3>
-        <p class="career-entry__org">Amazon India · Amazon Music</p>
-        <p><strong>SyncCorrection:</strong> Built a deep-learning lyric-audio alignment model for a multi-million-track catalogue. Median onset error was 85 ms, and 97.1% of line starts were within 500 ms. Confidence-based safety routing was projected to reduce tickets by about 26%.</p><p><strong>FactRanker:</strong> Developed an LLM-assisted labeling pipeline that reached 73% evidence precision, 21 percentage points above the baseline. Ranking changes were associated with 40% lower repetition and 25% higher diversity in production.</p>
-        <a class="text-link" href="{{ '/experience/' | relative_url }}">Read the experience details <span aria-hidden="true">↗</span></a>
+        <p class="career-entry__date">November 2022 to September 2023 · Industry</p>
+        <h3>Data Engineer Intern</h3>
+        <p class="career-entry__org">Gramrite Solutions</p>
+        <p>Worked on Smart IVR classification, web scraping and data collection, and data visualization and analysis. The keypad-interaction classifier reached approximately 91% accuracy.</p>
+      </div>
+    </article>
+
+    <article class="career-entry">
+      <img class="career-entry__mark" src="{{ '/images/portfolio/utu.jpeg' | relative_url }}" alt="Uttarakhand Technical University emblem">
+      <div class="career-entry__body">
+        <p class="career-entry__date">2018 to 2022 · Education</p>
+        <h3>B.Tech, Electronics and Communication Engineering</h3>
+        <p class="career-entry__org">Govind Ballabh Pant Institute · Uttarakhand Technical University</p>
+        <p>Specialization in Intelligent Systems. This engineering foundation led to later work in machine learning and data-driven systems.</p>
       </div>
     </article>
   </div>

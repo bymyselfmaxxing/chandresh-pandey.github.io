@@ -17,7 +17,7 @@ author_profile: false
   <article class="role-entry">
     <div class="role-entry__heading">
       <div><p class="role-entry__date">March 2026 to September 2026 · Bengaluru, India</p><h3>Applied Scientist Intern</h3><p class="role-entry__org">Amazon India · Amazon Music</p></div>
-      <span class="role-entry__mark" aria-hidden="true">AM</span>
+      <img class="role-entry__mark" src="{{ '/images/portfolio/amazon_logo.jpeg' | relative_url }}" alt="Amazon logo">
     </div>
 
     <section class="workstream">
@@ -42,7 +42,7 @@ author_profile: false
   <article class="role-entry">
     <div class="role-entry__heading">
       <div><p class="role-entry__date">November 2022 to September 2023</p><h3>Data Engineer Intern</h3><p class="role-entry__org">Gramrite Solutions</p></div>
-      <span class="role-entry__mark role-entry__mark--warm" aria-hidden="true">GS</span>
+      <img class="role-entry__mark" src="{{ '/images/portfolio/gramrite.jpeg' | relative_url }}" alt="Gramrite Solutions logo">
     </div>
     <div class="workstream">
       <p class="workstream__label">Classification · Data collection · Analysis</p>
@@ -55,12 +55,14 @@ author_profile: false
 <section class="experience-section education-section" aria-labelledby="education-heading">
   <header class="section-heading"><p class="eyebrow">Education</p><h2 id="education-heading">Research and engineering foundations</h2></header>
   <article class="education-entry">
+    <img class="education-entry__mark" src="{{ '/images/portfolio/dtu.jpeg' | relative_url }}" alt="Delhi Technological University logo">
     <p class="role-entry__date">2024 to 2026 · Delhi, India</p>
     <h3>M.Tech by Research, Computer Science and Engineering</h3>
     <p class="role-entry__org">Delhi Technological University</p>
     <p>Research-oriented graduate degree in computer science. CGPA: 7.9/10. The final phase of the degree overlapped with the Amazon Music internship from March to September 2026.</p>
   </article>
   <article class="education-entry">
+    <img class="education-entry__mark" src="{{ '/images/portfolio/utu.jpeg' | relative_url }}" alt="Uttarakhand Technical University emblem">
     <p class="role-entry__date">2018 to 2022</p>
     <h3>B.Tech, Electronics and Communication Engineering</h3>
     <p class="role-entry__org">Govind Ballabh Pant Institute · Uttarakhand Technical University</p>
