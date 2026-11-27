@@ -1,16 +1,8 @@
-# main links links
+# Main navigation
 main:
   - title: "Projects"
     url: /projects/
-
-  - title : "Publications"
-    url: "/publications/"
-
-  # - title: "Blog"
-  #   url: /Blog/
-
-  - title: "Blog"
-    url: /allblogs/
-
+  - title: "Publications"
+    url: /publications/
   - title: "CV"
     url: /cv/
