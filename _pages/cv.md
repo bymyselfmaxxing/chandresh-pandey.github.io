@@ -75,11 +75,6 @@ Built a monitoring system to detect behavioral drift across Ollama, Groq, and Ge
 - Sequential alerting detected all injected shifts across 100 simulated 90-day trials, with a **0.97-day mean detection delay** and **0.18 false alarms per 100 days**.
 - [Source code](https://github.com/chandresh080/llm-drift-monitor)
 
-### Off-Policy Evaluation on the Open Bandit Dataset
-*Recommender Systems · Causal Evaluation · NumPy, MLflow, pytest, GitHub Actions, Docker*
-
-Implemented IPW, SNIPW, DM, and DR estimators; benchmarked them across synthetic configurations with varying policy overlap and model misspecification. Evaluated on the Open Bandit Dataset using an on-policy reference, analysing effective sample size and importance-weight concentration. Built a reproducible workflow with MLflow, pytest, GitHub Actions CI, and Docker.
-
 ## Technical Skills
 
 - **Programming and data:** Python, C++, SQL, Pandas, NumPy, EDA, feature engineering
