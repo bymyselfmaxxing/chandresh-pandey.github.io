@@ -307,3 +307,22 @@ a:focus-visible, button:focus-visible, iframe:focus-visible {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Archive pages do not use the single-page content wrapper. Apply the same editorial heading system there. */
+.archive .page-intro h2,
+.archive .project-entry h2,
+.archive .publication-entry h2,
+.archive .role-entry h3,
+.archive .education-entry h3,
+.archive .section-heading h2 {
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -.025em;
+  line-height: 1.22;
+}
+.archive p { color: #465652; }
+.archive .page-intro .eyebrow,
+.archive .project-kicker,
+.archive .workstream__label,
+.archive .publication-status { color: var(--accent); }
