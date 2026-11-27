@@ -11,7 +11,7 @@ redirect_from:
 <section class="home-intro">
   <div class="home-intro__copy">
     <p class="eyebrow">Applied ML researcher · Research and engineering</p>
-    <h2>Chandresh Pandey</h2>
+    <h2>Applied ML researcher</h2>
     <p class="home-intro__lead">I build and evaluate machine learning systems across audio, language, computer vision, and recommendation. I completed an M.Tech by Research in Computer Science and have worked on applied ML at Amazon Music.</p>
     <p class="home-intro__detail">My work combines deep-learning modelling, careful evaluation, and the engineering needed to make systems useful at scale. I have published research in biomedical NLP and study model behaviour, including the dynamics of state-space models.</p>
     <div class="hero-actions">
@@ -22,7 +22,7 @@ redirect_from:
       <a href="mailto:chandreshpandey.work@gmail.com">Email</a>
       <a href="https://www.linkedin.com/in/cheenu080/">LinkedIn</a>
       <a href="https://github.com/chandresh080">GitHub</a>
-      <a href="https://scholar.google.com/">Google Scholar</a>
+      <a href="https://scholar.google.com/scholar?q=Chandresh+Pandey+biomedical+named+entity+recognition">Google Scholar search</a>
     </nav>
   </div>
   <figure class="home-intro__portrait">
@@ -74,7 +74,7 @@ redirect_from:
         <p class="career-entry__date">March 2026 to September 2026 · Bengaluru, India</p>
         <h3>Applied Scientist Intern</h3>
         <p class="career-entry__org">Amazon India · Amazon Music</p>
-        <p>Built a deep-learning lyric-audio alignment model for a multi-million-track catalogue, reaching 85 ms median onset error and placing 97.1% of line starts within 500 ms. Also developed LLM-assisted labels and ranking improvements, with measured evidence precision of 73% and production changes associated with 40% less repetition and 25% more diversity.</p>
+        <p><strong>SyncCorrection:</strong> Built a deep-learning lyric-audio alignment model for a multi-million-track catalogue. Median onset error was 85 ms, and 97.1% of line starts were within 500 ms. Confidence-based safety routing was projected to reduce tickets by about 26%.</p><p><strong>FactRanker:</strong> Developed an LLM-assisted labeling pipeline that reached 73% evidence precision, 21 percentage points above the baseline. Ranking changes were associated with 40% lower repetition and 25% higher diversity in production.</p>
         <a class="text-link" href="{{ '/experience/' | relative_url }}">Read the experience details <span aria-hidden="true">↗</span></a>
       </div>
     </article>
