@@ -9,7 +9,7 @@ redirect_from:
 
 ## Chandresh Pandey
 
-[Print or save this CV as PDF](#){: .btn .btn--primary onclick="window.print()"}
+<button class="btn btn--primary" type="button" onclick="window.print()">Print or save this CV as PDF</button>
 
 
 
