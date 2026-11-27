@@ -5,12 +5,6 @@ permalink: /publications/
 author_profile: false
 ---
 
-<div class="page-intro page-intro--plain">
-  <p class="eyebrow">Research output</p>
-  <h2>Publications and preprints</h2>
-  <p>Work in biomedical natural language processing and the study of state-space model dynamics.</p>
-</div>
-
 <section class="publication-list" aria-label="Research papers">
   <article class="publication-entry">
     <p class="publication-status">Published conference paper <span>2026</span></p>
