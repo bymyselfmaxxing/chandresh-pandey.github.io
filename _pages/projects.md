@@ -7,12 +7,12 @@ author_profile: true
 
 ## Selected Projects
 
-### Text-Guided Image Segmentation — PromptSeg
+### Text-Guided Image Segmentation - PromptSeg
 *Computer Vision · Parameter-Efficient Fine-Tuning · Python, PyTorch, OpenCV, CLIPSeg, LoRA*
 
 Developed a text-guided segmentation pipeline for drywall cracks and taping joints using CLIPSeg. Built an annotation pipeline to convert COCO polygons and bounding boxes into segmentation masks, then fine-tuned using LoRA with BCE and Dice losses.
 
-- **0.468 mIoU** with approximately 995K trainable parameters — 0.6% of the 159M-parameter model.
+- **0.468 mIoU** with approximately 995K trainable parameters, 0.6% of the 159M-parameter model.
 - Full fine-tuning reference: **0.530 mIoU**.
 
 [Source code](https://github.com/chandresh080/promptseg)
@@ -35,8 +35,3 @@ Implemented inverse-propensity weighting (IPW), self-normalized IPW (SNIPW), dir
 Built a reproducible workflow with experiment tracking, tests, CI, and containerization.
 
 [Source code](https://github.com/chandresh-pandey-ml)
-
-### SmartIVR Classification
-*Supervised Learning · Feature Engineering*
-
-Built a supervised classifier to predict categories from keypad interaction data for a Smart IVR system, achieving approximately **91% classification accuracy** during an internship at Gramrite Solutions.
