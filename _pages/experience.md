@@ -16,7 +16,7 @@ author_profile: false
       <img class="role-entry__mark" src="{{ '/images/portfolio/amazon_logo.jpeg' | relative_url }}" alt="Amazon logo">
     </header>
     <div class="role-entry__content">
-      <p>Worked as an Applied Scientist Intern at Amazon Music, developing machine learning solutions for audio alignment and content ranking.</p>
+      <p>Developed machine learning solutions for audio alignment and content ranking.</p>
       <p>Developed a deep-learning lyric synchronization system to improve timestamp accuracy across a multi-million-track music library. It achieved 85 ms median onset error, with 97.1% of line starts within 500 ms. To make alignment more reliable, I calibrated model confidence, focused training on lyric boundaries, and routed uncertain results for review.</p>
       <p>Also developed a dual-LLM annotation pipeline for content ranking, evaluated seven models, and reached 73% evidence precision, 21 percentage points above the single-model baseline. Ranking improvements reduced content repetition by 40% and increased recommendation diversity by 25% in production.</p>
     </div>
@@ -32,7 +32,7 @@ author_profile: false
       <img class="role-entry__mark" src="{{ '/images/portfolio/gramrite.jpeg' | relative_url }}" alt="GramRite Solutions logo">
     </header>
     <div class="role-entry__content">
-      <p>Worked as a Data Engineer Intern at GramRite Solutions, contributing to data processing, automation, and machine learning projects.</p>
+      <p>Contributed to data processing, automation, and machine learning projects.</p>
       <p>Developed a supervised machine learning classifier for the SmartIVR system to categorise customer calls using keypad interaction data. I engineered features and built the model, achieving approximately 91% classification accuracy to support automated call routing.</p>
       <p>Also used Python, SQL, and web scraping to automate data collection, process datasets, and support data analysis.</p>
     </div>
