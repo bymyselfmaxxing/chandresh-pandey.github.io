@@ -1,15 +1,14 @@
 ---
-title: "Paper Title Number 2"
+title: "More Experts, Worse Dynamics: Inverse Scaling and Spectral Bias in Mixture-of-Experts State-Space Models"
 collection: publications
-permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
-date: 2010-10-01
-venue: 'Journal 1'
-paperurl: 'http://academicpages.github.io/files/paper2.pdf'
-citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+permalink: /publication/more-experts-worse-dynamics/
+excerpt: "An empirical study of inverse scaling and spectral bias in Mixture-of-Experts State-Space Models."
+date: 2026-08-01
+venue: "arXiv preprint, 2026"
+paperurl: "https://arxiv.org/abs/2608.21840"
+citation: 'C. Pandey. "More Experts, Worse Dynamics: Inverse Scaling and Spectral Bias in Mixture-of-Experts State-Space Models." arXiv preprint arXiv:2608.21840 [cs.LG], 2026.'
 ---
-This paper is about the number 2. The number 3 is left for future work.
 
-[Download paper here](http://academicpages.github.io/files/paper2.pdf)
+An arXiv preprint studying inverse scaling and spectral bias in Mixture-of-Experts State-Space Models.
 
-Recommended citation: Your Name, You. (2010). "Paper Title Number 2." <i>Journal 1</i>. 1(2).
+[Read the preprint](https://arxiv.org/abs/2608.21840)
