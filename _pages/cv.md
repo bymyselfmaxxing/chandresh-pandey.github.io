@@ -9,7 +9,11 @@ redirect_from:
 
 ## Chandresh Pandey
 
-<button class="btn btn--primary" type="button" onclick="window.print()">Print or save this CV as PDF</button>
+[Download CV (PDF)]({{ '/files/chandresh_pandey_cv.pdf' | relative_url }}){: .btn .btn--primary}
+
+<iframe src="{{ '/files/chandresh_pandey_cv.pdf' | relative_url }}" title="Chandresh Pandey CV" width="100%" height="900" style="border: 1px solid #ddd; border-radius: 6px;" loading="lazy"></iframe>
+
+<p>If the PDF does not display in your browser, <a href="{{ '/files/chandresh_pandey_cv.pdf' | relative_url }}">download the CV here</a>.</p>
 
 
 
