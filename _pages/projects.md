@@ -5,8 +5,6 @@ permalink: /projects/
 author_profile: true
 ---
 
-## Selected Projects
-
 ### Text-Guided Image Segmentation - PromptSeg
 *Computer Vision · Parameter-Efficient Fine-Tuning · Python, PyTorch, OpenCV, CLIPSeg, LoRA*
 
