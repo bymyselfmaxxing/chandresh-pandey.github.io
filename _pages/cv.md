@@ -9,6 +9,10 @@ redirect_from:
 
 ## Chandresh Pandey
 
+[Print or save this CV as PDF](#){: .btn .btn--primary onclick="window.print()"}
+
+
+
 **Applied ML Researcher**  
 Bengaluru, India · [Email](mailto:chandreshpandey.work@gmail.com) · [+91-7248723555](tel:+917248723555)  
 [LinkedIn](https://www.linkedin.com/in/cheenu080/) · [GitHub](https://github.com/chandresh080)
@@ -19,8 +23,8 @@ Applied ML researcher with an M.Tech by Research in Computer Science and experie
 
 ## Work Experience
 
-### Applied Scientist Intern — Amazon India (Amazon Music)
-*March 2026 – September 2026 · Bengaluru, India*
+### Applied Scientist Intern - Amazon India (Amazon Music)
+*March 2026 - September 2026 · Bengaluru, India*
 
 **SyncCorrection · Speech/audio, lyric-audio alignment, deep learning**
 
@@ -38,10 +42,10 @@ Developed a dual-LLM annotation pipeline to convert hundreds of thousands of ite
 - Reworked the ranking system's reward signal using the cleaned labels across millions of logged interactions.
 - Added three ranking features associated with **40% lower content repetition** and **25% higher diversity** in production.
 
-### Data Engineer Intern — Gramrite Solutions
-*November 2022 – September 2023*
+### Data Engineer Intern - Gramrite Solutions
+*November 2022 - September 2023*
 
-Built a supervised ML classifier for a Smart IVR system to predict categories from keypad interaction data, engineering input features and achieving approximately **91% classification accuracy**.
+Built a supervised ML classifier for a Smart IVR system to predict categories from keypad interaction data, engineering input features and achieving approximately **91% classification accuracy**. Also worked on **web scraping** to collect and structure relevant data, and created **data visualizations** to support analysis and reporting.
 
 ## Publications
 
@@ -51,14 +55,14 @@ Built a supervised ML classifier for a Smart IVR system to predict categories fr
 ## Education
 
 ### M.Tech by Research, Computer Science and Engineering
-*Delhi Technological University, Delhi · 2024–2026 · CGPA: 7.9/10*
+*Delhi Technological University, Delhi · 2024-2026 · CGPA: 7.9/10*
 
 ### B.Tech, Electronics and Communication Engineering
-*Specialization: Intelligent Systems · Uttarakhand Technical University · 2018–2022*
+*Specialization: Intelligent Systems · Uttarakhand Technical University · 2018-2022*
 
 ## Selected Projects
 
-### Text-Guided Image Segmentation — PromptSeg
+### Text-Guided Image Segmentation - PromptSeg
 *Computer Vision · Parameter-Efficient Fine-Tuning · Python, PyTorch, OpenCV, CLIPSeg, LoRA*
 
 Developed a text-guided segmentation pipeline for drywall cracks and taping joints using CLIPSeg, with an annotation pipeline converting COCO polygons and bounding boxes into segmentation masks. Implemented LoRA fine-tuning with BCE and Dice loss.
@@ -84,5 +88,5 @@ Built a monitoring system to detect behavioral drift across Ollama, Groq, and Ge
 
 ## Achievements
 
-- **1st Place, Amazon Music Hackathon 2026** — graph-based music discovery prototype.
-- **Leadership Recognition, Amazon Music** — lyrics auto-fix demo selected as a favourite by the VP.
+- **1st Place, Amazon Music Hackathon 2026** - graph-based music discovery prototype.
+- **Leadership Recognition, Amazon Music** - lyrics auto-fix demo selected as a favourite by the VP.
