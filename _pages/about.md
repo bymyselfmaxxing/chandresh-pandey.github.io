@@ -48,4 +48,4 @@ Uttarakhand Technical University · 2018–2022
 
 I am interested in practical machine learning research: understanding why models behave the way they do, building evaluations that reveal their limitations, and translating promising methods into useful systems.
 
-[Projects](/projects/) · [Publications](/publications/) · [CV](/cv/) · [GitHub](https://github.com/chandresh080) · [LinkedIn](https://www.linkedin.com/in/cheenu080/)
+[Projects]({{ '/projects/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [CV]({{ '/cv/' | relative_url }}) · [GitHub](https://github.com/chandresh080) · [LinkedIn](https://www.linkedin.com/in/cheenu080/)
