@@ -1,7 +1,11 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "PromptSeg — Text-Guided Image Segmentation"
+excerpt: "CLIPSeg and LoRA for segmentation of drywall cracks and taping joints."
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+Developed a text-guided segmentation pipeline for drywall cracks and taping joints. The workflow includes COCO annotation conversion, CLIPSeg adaptation, and parameter-efficient LoRA fine-tuning.
+
+**Result:** 0.468 mIoU with approximately 995K trainable parameters (0.6% of the 159M-parameter model).
+
+[View source code](https://github.com/chandresh080/promptseg)
