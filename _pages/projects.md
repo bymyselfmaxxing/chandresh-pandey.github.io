@@ -17,6 +17,9 @@ Developed a text-guided segmentation pipeline for drywall cracks and taping join
 
 [Source code](https://github.com/chandresh080/promptseg)
 
+![PromptSeg qualitative results showing the original image, ground-truth mask, and model prediction]({{ '/images/projects/promptseg-qualitative.jpg' | relative_url }})
+
+
 ### LLM Behavioral Drift Monitoring System
 *LLM Evaluation · Statistical Monitoring · MLOps · Python, SciPy, FastAPI, MLflow, SQLite, Docker*
 
@@ -26,6 +29,9 @@ Built a monitoring system to detect behavioral drift across Ollama, Groq, and Ge
 - In 100 simulated 90-day trials, sequential alerting detected all injected shifts with a **0.97-day mean detection delay** and **0.18 false alarms per 100 days**.
 
 [Source code](https://github.com/chandresh080/llm-drift-monitor)
+
+![LLM Behavioral Drift Monitor dashboard showing live monitoring status and detector results]({{ '/images/projects/llm-drift-monitor-dashboard.jpg' | relative_url }})
+
 
 ### Off-Policy Evaluation on the Open Bandit Dataset
 *Recommender Systems · Causal Evaluation · NumPy, MLflow, pytest, Docker*
