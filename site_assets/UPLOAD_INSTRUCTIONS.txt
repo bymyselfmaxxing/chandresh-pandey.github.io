@@ -1,0 +1,7 @@
+Upload these files into the repository root, preserving the folder paths:
+
+images/projects/promptseg-qualitative.jpg
+images/projects/llm-drift-monitor-dashboard.jpg
+files/chandresh_pandey_cv.pdf
+
+The Projects page already references the two image paths. The CV page already references files/chandresh_pandey_cv.pdf for both its embedded viewer and download link.
