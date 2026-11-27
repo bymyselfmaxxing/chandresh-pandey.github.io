@@ -5,37 +5,9 @@ permalink: /projects/
 author_profile: true
 ---
 
-### Text-Guided Image Segmentation - PromptSeg
-*Computer Vision · Parameter-Efficient Fine-Tuning · Python, PyTorch, OpenCV, CLIPSeg, LoRA*
-
-Developed a text-guided segmentation pipeline for drywall cracks and taping joints using CLIPSeg. Built an annotation pipeline to convert COCO polygons and bounding boxes into segmentation masks, then fine-tuned using LoRA with BCE and Dice losses.
-
-- **0.468 mIoU** with approximately 995K trainable parameters, 0.6% of the 159M-parameter model.
-- Full fine-tuning reference: **0.530 mIoU**.
-
-[Source code](https://github.com/chandresh080/promptseg)
-
-![PromptSeg qualitative results showing the original image, ground-truth mask, and model prediction]({{ '/images/projects/promptseg-qualitative.jpg' | relative_url }})
-
-
-### LLM Behavioral Drift Monitoring System
-*LLM Evaluation · Statistical Monitoring · MLOps · Python, SciPy, FastAPI, MLflow, SQLite, Docker*
-
-Built a monitoring system to detect behavioral drift across Ollama, Groq, and Gemini using versioned prompts and statistical tests over response embeddings, without labelled data.
-
-- Evaluated detection across **1,000 simulated trials**, with a **1.9% false-positive rate**.
-- In 100 simulated 90-day trials, sequential alerting detected all injected shifts with a **0.97-day mean detection delay** and **0.18 false alarms per 100 days**.
-
-[Source code](https://github.com/chandresh080/llm-drift-monitor)
-
-![LLM Behavioral Drift Monitor dashboard showing live monitoring status and detector results]({{ '/images/projects/llm-drift-monitor-dashboard.jpg' | relative_url }})
-
-
-### Off-Policy Evaluation on the Open Bandit Dataset
-*Recommender Systems · Causal Evaluation · NumPy, MLflow, pytest, Docker*
-
-Implemented inverse-propensity weighting (IPW), self-normalized IPW (SNIPW), direct method (DM), and doubly robust (DR) estimators. Benchmarked estimator behaviour across synthetic configurations with varying policy overlap and model misspecification, and evaluated on the Open Bandit Dataset using an on-policy reference.
-
-Built a reproducible workflow with experiment tracking, tests, CI, and containerization.
-
-[Source code](https://github.com/chandresh-pandey-ml)
+<div class="page-intro"><p class="eyebrow">Selected work</p><h2>Projects built around practical questions.</h2><p>Each project starts with a modelling or evaluation problem and follows it through implementation, measurement, and analysis.</p></div>
+<div class="project-list">
+<article class="project-card"><div class="project-card__header"><span class="project-number">01</span><span class="project-domain">Computer Vision · Efficient Fine-Tuning</span></div><h2>Text-Guided Image Segmentation</h2><p class="project-subtitle">PromptSeg</p><p>Developed a text-guided segmentation pipeline for drywall cracks and taping joints using CLIPSeg. Built an annotation pipeline to convert COCO polygons and bounding boxes into segmentation masks, then fine-tuned using LoRA with BCE and Dice losses.</p><div class="metric-row"><div><strong>0.468</strong><small>mIoU</small></div><div><strong>995K</strong><small>Trainable parameters</small></div><div><strong>0.6%</strong><small>Of 159M model parameters</small></div></div><div class="project-tags"><span>PyTorch</span><span>CLIPSeg</span><span>LoRA</span><span>OpenCV</span></div><a class="text-link" href="https://github.com/chandresh080/promptseg">View source code <span>↗</span></a><figure class="project-visual"><img src="{{ '/images/projects/promptseg-qualitative.jpg' | relative_url }}" alt="PromptSeg qualitative results showing original image, ground-truth mask, and model prediction"><figcaption>Qualitative result: original image, ground-truth mask, and text-conditioned prediction.</figcaption></figure></article>
+<article class="project-card"><div class="project-card__header"><span class="project-number">02</span><span class="project-domain">LLM Evaluation · Statistical Monitoring</span></div><h2>LLM Behavioral Drift Monitor</h2><p class="project-subtitle">Monitoring model behaviour without labelled ground truth</p><p>Built a monitoring system to detect behavioural drift across Ollama, Groq, and Gemini using versioned prompts and statistical tests over response embeddings, without labelled data.</p><div class="metric-row"><div><strong>1,000</strong><small>Simulated trials</small></div><div><strong>1.9%</strong><small>False-positive rate</small></div><div><strong>0.97 days</strong><small>Mean detection delay</small></div></div><div class="project-tags"><span>Python</span><span>SciPy</span><span>FastAPI</span><span>MLflow</span><span>Docker</span></div><a class="text-link" href="https://github.com/chandresh080/llm-drift-monitor">View source code <span>↗</span></a><figure class="project-visual"><img src="{{ '/images/projects/llm-drift-monitor-dashboard.jpg' | relative_url }}" alt="LLM Behavioral Drift Monitor dashboard showing live monitoring status and detector results"><figcaption>Monitoring console with service health, detector results, and recent alerts.</figcaption></figure></article>
+<article class="project-card"><div class="project-card__header"><span class="project-number">03</span><span class="project-domain">Recommender Systems · Causal Evaluation</span></div><h2>Off-Policy Evaluation</h2><p class="project-subtitle">Open Bandit Dataset</p><p>Implemented inverse-propensity weighting (IPW), self-normalized IPW (SNIPW), direct method (DM), and doubly robust (DR) estimators. Benchmarked estimator behaviour across synthetic configurations with varying policy overlap and model misspecification, and evaluated on the Open Bandit Dataset using an on-policy reference.</p><div class="project-tags"><span>NumPy</span><span>MLflow</span><span>pytest</span><span>Docker</span></div><a class="text-link" href="https://github.com/chandresh-pandey-ml">View source code <span>↗</span></a></article>
+</div>
