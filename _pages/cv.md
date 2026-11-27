@@ -7,5 +7,8 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
-[Download](https://github.com/cheenu080/chandresh-pandey.github.io/blob/main/files/chandresh_pandey_intern.pdf) CV in pdf format
+My current CV is available below.
+
+[**Download CV (PDF)**]({{ base_path }}/files/chandresh_pandey_cv.pdf){: .btn .btn--primary }
+
+[View the PDF in your browser]({{ base_path }}/files/chandresh_pandey_cv.pdf)
